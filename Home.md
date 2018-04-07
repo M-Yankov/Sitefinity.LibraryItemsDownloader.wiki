@@ -73,9 +73,9 @@ You may need to add `<assemblyBinding />` configurations:
 where `<sfVersion>` is the version of the Sitefinty in the project.
 and `<openAccessVersion>` is the version of the Telerik.OpenAccess assembly.
 
-**There are several ways to identiy which version of sitefinity you are using**
+**There are several ways to identify which version of sitefinity you are using**
 
-1. If you have access to the backend - open the licessing page (under Administration).
+1. If you have access to the backend - open the licensing page (under Administration).
 1. At the home page open the page source and search for meta tag `<meta name="Generator" content="Sitefinity 8.1.5800.0 PU" />`
 1. In Visual Studio, expand the references of the project, find Telerik.Sitefinity , Right click > properties
 
@@ -86,28 +86,4 @@ source: https://knowledgebase.progress.com/articles/Article/How-to-check-your-cu
 
 It's recommended to make a backup of the project and database before proceed.
 
-### Compatibility
-
-#### Browsers
-
-- Mozilla Firefox
-- Google Chrome
-- Internet Explorer 11
-- Edge
-
-#### .NET
-
-| Version |  |
-|--|--|
-| 4.0 |  :white_check_mark: |
-| 4.5 |  :white_check_mark: | 
-| 4.5+ |  :white_check_mark: | 
-| .NET CORE | :x: | 
-
-
-#### Sitefinity versions
-
-- All versions equal to `7.3.5600` or higher (it may work with previous versions, but it's not tested.)
-  - The latest version that it works with is 2`10.2.6602.0`
-  
 
