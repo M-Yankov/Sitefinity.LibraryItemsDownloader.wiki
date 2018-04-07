@@ -23,6 +23,7 @@ Add **Sitefinity.LibraryItemsDownloader.dll** as reference.
 
 Clone the project to local machine.  
 From your solution, right click, `Add existing project` and navigate to `Sitefinity.LibraryItemsDownloader.csproj`
+Add Sitefinity.LibraryItemsDownloader as project reference.
 
 #### Additional 
 
