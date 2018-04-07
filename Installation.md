@@ -1,7 +1,7 @@
 
 ### How to install:
 
-#### From [NuGet](https://www.nuget.org/packages/Sitefinity.LibraryItemsDownloader/)
+#### 1. From [NuGet](https://www.nuget.org/packages/Sitefinity.LibraryItemsDownloader/)
 
 - if you are using Sitefinity between `7.3.5600` and `9.0.6041` inclusive.
 
@@ -12,6 +12,17 @@
 `PM > Install-Package Sitefinity.LibraryItemsDownloader -Version 9.1.6100`
 
 The difference between versions is a little change in the Sitefinity API when saving configuration files.
+
+#### 2. From [Releases](https://github.com/M-Yankov/Sitefinity.LibraryItemsDownloader/releases) page
+
+Download the release depending on your sitefinity version.  
+Open your project with Visual Studio.  
+Add **Sitefinity.LibraryItemsDownloader.dll** as reference.  
+
+#### 3. Debug or troubleshoot problems of the project
+
+Clone the project to local machine.  
+From your solution, right click, `Add existing project` and navigate to `Sitefinity.LibraryItemsDownloader.csproj`
 
 #### Additional 
 
