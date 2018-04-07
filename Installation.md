@@ -59,6 +59,8 @@ You may need to add `<assemblyBinding />` configurations:
 where `<sfVersion>` is the version of the Sitefinty in the project.
 and `<openAccessVersion>` is the version of the Telerik.OpenAccess assembly.
 
+The dependencies are added using this approach instead as nuget package, because lot of sitefinity projects have directly references to dll-s.
+
 **There are several ways to identify which version of sitefinity you are using**
 
 1. If you have access to the backend - open the licensing page (under Administration).
