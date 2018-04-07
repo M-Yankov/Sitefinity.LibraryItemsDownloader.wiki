@@ -15,18 +15,6 @@ It adds an additional dropdown item, which allow you download the selected libra
 _This package is supposed to be used with **sitefinity** projects only._  
 [Get trial version of Sitefinity](http://sitefinity.com)
 
-### How to use
-
-Open an image (video/documents) library, select some of the items, expand `More actions` and click `Download selected images` _(for image libraries)_  
-Also you can select a folder and it will collect all of the content recursively _(i.e. all nested forders)_. 
-
-| Demo |
-| ----- |
-|   ![ScreenShot Old Versions](./Images/Demo.gif)  |
-
-
-In order to download items from more than one library at once, you can use filter all library items. _(Usually located at the right site of the page)_
-
 ### How to install:
 
 - if you are using Sitefinity between `7.3.5600` and `9.0.6041` inclusive.
