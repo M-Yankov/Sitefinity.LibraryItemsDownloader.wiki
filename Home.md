@@ -10,7 +10,7 @@ It adds an additional dropdown item, which allow you download the selected libra
 
 | Old Versions | New Versions  |
 | ------- | ------- |
-| ![ScreenShot Old Versions](./Images/SitefinityOld.png) | ![Screen Shot new version](./Images/SitefinityNew.png) |
+| ![ScreenShot Old Versions](https://raw.githubusercontent.com/M-Yankov/Sitefinity.LibraryItemsDownloader/master/Images/SitefinityOld.png) | ![Screen Shot new version](https://raw.githubusercontent.com/M-Yankov/Sitefinity.LibraryItemsDownloader/master/Images/SitefinityNew.png) |
 
 _This package is supposed to be used with **sitefinity** projects only._  
 [Get trial version of Sitefinity](http://sitefinity.com)
